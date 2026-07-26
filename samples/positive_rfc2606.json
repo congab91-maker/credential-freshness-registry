@@ -1,0 +1,14 @@
+{
+  "description": "Positive demo input - registered and verified on-chain exactly as below. Expected result: outcome VERIFIED, status VERIFIED, is_verified true while FRESH.",
+  "method_register": "register_claim",
+  "args": {
+    "subject_label": "RFC Editor Publication",
+    "issuer_url": "https://www.rfc-editor.org/info/rfc2606",
+    "descriptor": "RFC 2606, titled Reserved Top Level DNS Names, is listed as a published RFC with status Best Current Practice on this RFC Editor info page",
+    "fresh_window_secs": 2592000,
+    "expiry_window_secs": 5184000,
+    "recheck_cooldown_secs": 600
+  },
+  "method_verify": "verify_claim",
+  "verify_args": ["0"]
+}

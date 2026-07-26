@@ -1,0 +1,14 @@
+{
+  "description": "Negative demo input - registered and verified on-chain exactly as below. The described RFC does not exist on the issuer page. Expected result: outcome NOT_LISTED, status REJECTED, is_verified false.",
+  "method_register": "register_claim",
+  "args": {
+    "subject_label": "Fictitious RFC",
+    "issuer_url": "https://www.rfc-editor.org/info/rfc2606",
+    "descriptor": "An RFC numbered 99999, titled Unicorn Transport Protocol, is listed as a published RFC on this RFC Editor info page",
+    "fresh_window_secs": 2592000,
+    "expiry_window_secs": 5184000,
+    "recheck_cooldown_secs": 600
+  },
+  "method_verify": "verify_claim",
+  "verify_args": ["1"]
+}
